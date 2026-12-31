@@ -61,4 +61,4 @@ Public SSH keys embedded into the installer images are defined in [`keys.nix`](.
 ## Note on ARM Single Board Computers (SBCs)
 
 - **UEFI ARM** (e.g. ARM VMs on Proxmox, Ampere Altra servers, Apple Silicon with UEFI) can boot the `iso-aarch64` ISO directly.
-- **ARM SBCs** (such as ODROID-M1S or Raspberry Pi) do not use standard PC UEFI/BIOS and typically cannot boot ISO-9660 images directly. For the ODROID-M1S, see [`nix-odroid-m1s`](../nix-odroid-m1s) to produce bootable SD/eMMC images or use Hardkernel's `EMMC2UMS` utility.
+- **ARM SBCs** (such as ODROID-M1S or Raspberry Pi) do not use standard PC UEFI/BIOS and typically cannot boot ISO-9660 images directly. For the ODROID-M1S, see [`nix-odroid-m1s`](https://github.com/silentnyte/nix-odroid-m1s) to produce bootable SD/eMMC images or use Hardkernel's `EMMC2UMS` utility.
